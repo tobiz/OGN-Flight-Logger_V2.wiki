@@ -1,6 +1,6 @@
 Welcome to the OGN-Flight-Logger_V2 wiki!
 
-Python APRS/OGN program to log flight times, durations and maximum heights achieved.  It can also optionally record flight tracks, send emails when flights take off or land, determine which tug aircraft has been used to launch a glider.
+This is a Python APRS/OGN program to log flight times, durations and maximum heights achieved.  It can also optionally record flight tracks, send emails when flights take off or land, determine which tug aircraft has been used to launch a glider.
 
 This python program creates an SQlite db of flights from a given location and aircraft list (the later two parameters are to be be developed into a more generalised format).
 
